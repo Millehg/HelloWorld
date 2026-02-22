@@ -1,0 +1,15 @@
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/bin/Debug/net9.0/HelloWorld
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/bin/Debug/net9.0/HelloWorld.deps.json
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/bin/Debug/net9.0/HelloWorld.runtimeconfig.json
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/bin/Debug/net9.0/HelloWorld.dll
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/bin/Debug/net9.0/HelloWorld.pdb
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/HelloWorld.AssemblyInfoInputs.cache
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/HelloWorld.AssemblyInfo.cs
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/HelloWorld.csproj.CoreCompileInputs.cache
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/HelloWorld.dll
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/refint/HelloWorld.dll
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/HelloWorld.pdb
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/HelloWorld.genruntimeconfig.cache
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/ref/HelloWorld.dll
+/Users/millegersvang/Desktop/Softwareudvikling/Uge 1/HelloWorld/obj/Debug/net9.0/HelloWorld.sourcelink.json
